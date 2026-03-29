@@ -4,7 +4,7 @@ Pure-Rust inference for the **SleepFM** (Sleep Foundation Model) polysomnography
 
 SleepFM is a contrastive multi-modal sleep model that processes variable-channel PSG inputs (EEG/EOG, Respiratory, ECG/EKG, EMG) into fixed-size embeddings using a SetTransformer architecture.
 
-**Reference:** [SleepFM: Multi-modal Multi-task Sleep Foundation Model](https://github.com/rthapa84/sleepfm-clinical)
+**Reference:** [SleepFM: Multi-modal Multi-task Sleep Foundation Model](https://github.com/zou-group/sleepfm-clinical)
 
 ## Architecture
 
@@ -163,4 +163,4 @@ The pretrained SleepFM model weights are licensed by their original authors unde
 This means the weights **may not be used for commercial purposes**. You are free to share and adapt the weights for non-commercial use, provided you give appropriate credit and indicate any changes made.
 
 If you use the SleepFM model or weights, please cite the original work:
-- [SleepFM: Multi-modal Multi-task Sleep Foundation Model](https://github.com/rthapa84/sleepfm-clinical)
+- [SleepFM: Multi-modal Multi-task Sleep Foundation Model](https://github.com/zou-group/sleepfm-clinical)
